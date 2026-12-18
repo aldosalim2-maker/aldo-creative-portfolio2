@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Aldo Salim Afif — Creative Designer, Media Enthusiast, and Visual Storyteller.">
+<title>Aldo Salim Afif — Creative Portfolio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root{--bg:#111817;--panel:#192321;--paper:#e9eee8;--muted:#9ba9a2;--line:rgba(233,238,232,.16);--accent:#b9e6a2;--ink:#14201d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--paper);font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}
+.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.mono{font:11px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font:700 15px 'Space Grotesk';letter-spacing:-.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:28px;font-size:12px;color:#c3cec8}.navlinks a:hover{color:var(--accent)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--paper);padding:8px 12px}
+.hero{min-height:690px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:7%;padding:74px 0 90px;position:relative}.hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid var(--line);border-radius:50%;right:8%;top:18%;z-index:0}.hero-copy,.portrait-wrap{position:relative;z-index:1}.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:26px}.dot{width:8px;height:8px;background:var(--accent);border-radius:50%;box-shadow:0 0 18px #b9e6a2}.hero h1{font:700 clamp(58px,8.5vw,112px)/.88 'Space Grotesk';letter-spacing:-.085em;margin:0 0 28px}.hero h1 span{color:var(--accent)}.intro{max-width:510px;color:#b6c1bb;line-height:1.8;font-size:15px}.hero-actions{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid var(--line);font-size:12px;font-weight:700;transition:.2s}.btn.primary{background:var(--accent);color:var(--ink);border-color:var(--accent)}.btn:hover{transform:translateY(-3px)}.portrait-wrap{justify-self:end;width:min(100%,350px);height:465px;border:1px solid rgba(233,238,232,.4);padding:12px;transform:rotate(2deg);background:#202c29}.portrait{width:100%;height:100%;object-fit:cover;object-position:top;filter:grayscale(100%)}.portrait-label{position:absolute;bottom:-28px;left:-32px;background:var(--accent);color:var(--ink);padding:12px 16px;font:11px 'DM Mono';transform:rotate(-3deg)}
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;color:#7e8c85;font:700 13px 'DM Mono';letter-spacing:.12em;white-space:nowrap}.marquee span{padding:0 30px}
+section{padding:105px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:44px;gap:20px}.section-head h2{font:700 clamp(38px,6vw,68px)/.95 'Space Grotesk';letter-spacing:-.07em;margin:12px 0 0}.section-head p{max-width:330px;color:var(--muted);font-size:13px;line-height:1.7}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:9%}.about-copy{font-size:clamp(19px,2.5vw,27px);line-height:1.5;letter-spacing:-.04em}.about-copy em{font-style:normal;color:var(--accent)}.about-details{display:grid;grid-template-columns:1fr 1fr;gap:24px}.detail{border-top:1px solid var(--line);padding-top:14px}.detail strong{display:block;font:600 15px 'Space Grotesk';margin:10px 0}.detail p{color:var(--muted);font-size:12px;line-height:1.7;margin:0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.filter{border:1px solid var(--line);background:none;color:#b9c4be;padding:9px 14px;font-size:11px;cursor:pointer}.filter.active,.filter:hover{background:var(--accent);border-color:var(--accent);color:var(--ink)}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}.project{cursor:pointer;min-width:0}.project-image{height:310px;overflow:hidden;background:#202c29;border:1px solid var(--line);position:relative}.project-image img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s,opacity .3s;opacity:.9}.project:hover img{transform:scale(1.035);opacity:1}.project-meta{display:flex;justify-content:space-between;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}.project h3{font:600 19px 'Space Grotesk';margin:0 0 5px;letter-spacing:-.04em}.project p{margin:0;color:var(--muted);font-size:11px}.project .year{font:11px 'DM Mono';color:var(--accent);white-space:nowrap}
+.experience{display:grid;grid-template-columns:.7fr 1.3fr;gap:8%}.exp-intro{color:var(--muted);font-size:13px;line-height:1.8;max-width:290px}.exp-list{border-top:1px solid var(--line)}.exp{display:grid;grid-template-columns:125px 1fr auto;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);align-items:start}.exp .date{font:10px 'DM Mono';color:var(--accent);padding-top:5px}.exp h3{font:600 17px 'Space Grotesk';margin:0 0 5px}.exp p{font-size:12px;color:var(--muted);margin:0;line-height:1.6}.exp .type{font:10px 'DM Mono';color:var(--muted)}
+.awards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.award{background:var(--panel);padding:24px;min-height:175px;border:1px solid var(--line)}.award .rank{font:700 32px 'Space Grotesk';color:var(--accent);letter-spacing:-.06em}.award h3{font:600 14px 'Space Grotesk';margin:20px 0 7px}.award p{font-size:11px;color:var(--muted);line-height:1.6;margin:0}
+
+.cv-panel{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:34px;background:var(--panel);border:1px solid var(--line)}
+.cv-copy h3{font:600 clamp(25px,3vw,38px)/1.05 'Space Grotesk';letter-spacing:-.06em;margin:18px 0 12px}
+.cv-copy p{max-width:390px;color:var(--muted);font-size:13px;line-height:1.8;margin:0 0 25px}
+.cv-facts{display:grid;gap:18px}
+.cv-facts>div{border-top:1px solid var(--line);padding-top:12px}
+.cv-facts strong,.cv-facts small{display:block}
+.cv-facts strong{font:600 14px 'Space Grotesk';margin:8px 0 4px}
+.cv-facts small{font-size:11px;color:var(--muted);line-height:1.6}
+
+.contact{background:var(--accent);color:var(--ink);padding:75px 0}.contact .mono{color:#435a4a}.contact h2{font:700 clamp(48px,9vw,105px)/.9 'Space Grotesk';letter-spacing:-.085em;margin:18px 0 30px}.contact-row{display:flex;justify-content:space-between;align-items:end;gap:20px}.contact p{max-width:370px;font-size:13px;line-height:1.7}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{border:1px solid rgba(20,32,29,.35);padding:12px 15px;font-size:11px;font-weight:700}.contact-links a:hover{background:var(--ink);color:var(--accent)}
+footer{padding:22px 0;color:var(--muted);font:10px 'DM Mono';display:flex;justify-content:space-between;gap:20px}
+.modal{display:none;position:fixed;inset:0;background:rgba(4,9,8,.92);z-index:10;padding:30px;overflow:auto}.modal.open{display:grid;place-items:center}.modal-inner{width:min(1000px,100%);background:#182320;border:1px solid var(--line);padding:18px;position:relative}.modal img{display:block;width:100%;max-height:75vh;object-fit:contain;background:#0d1412}.modal-close{position:absolute;right:16px;top:16px;background:var(--accent);border:0;padding:9px 13px;cursor:pointer;color:var(--ink);font-weight:700}.modal-caption{display:flex;justify-content:space-between;gap:20px;padding:15px 0 4px;color:var(--muted);font-size:12px}.modal-caption strong{color:var(--paper);font:600 16px 'Space Grotesk'}
+@media(max-width:760px){.wrap{width:min(100% - 32px,600px)}.navlinks{display:none}.menu{display:block}.navlinks.show{display:flex;position:absolute;top:65px;right:16px;background:#1b2925;padding:18px;z-index:5;flex-direction:column;gap:16px}.hero{grid-template-columns:1fr;min-height:0;padding:65px 0 80px;gap:55px}.hero:after{width:260px;height:260px;right:0;top:48%}.portrait-wrap{justify-self:center;width:245px;height:330px;margin-right:20px}.hero h1{font-size:clamp(58px,16vw,90px)}section{padding:75px 0}.section-head{display:block}.section-head p{margin-top:18px}.about-grid,.experience{grid-template-columns:1fr;gap:35px}.about-details{gap:18px}.projects{grid-template-columns:1fr;gap:22px}.project-image{height:270px}.exp{grid-template-columns:90px 1fr;gap:12px}.exp .type{grid-column:2}.awards{grid-template-columns:1fr 1fr}.contact-row{display:block}.contact-links{margin-top:24px}.cv-panel{grid-template-columns:1fr;gap:35px}footer{flex-direction:column}.modal{padding:12px}.modal-caption{display:block}.modal-caption span{display:block;margin-top:7px}}
+@media(max-width:420px){.awards{grid-template-columns:1fr}.project-image{height:225px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+<a class="brand" href="#home">ALDO<span>.</span></a>
+<div class="navlinks" id="navlinks"><a href="#about">ABOUT</a><a href="#works">WORKS</a><a href="#experience">EXPERIENCE</a><a href="#awards">AWARDS</a><a href="#cv">CV</a><a href="#contact">CONTACT</a></div>
+<button class="menu" id="menu">MENU</button>
+</nav>
+</header>
+<main>
+<div class="wrap" id="home">
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow mono"><span class="dot"></span> CREATIVE PORTFOLIO · 2026</div>
+<h1>ALDO<br>SALIM<br><span>AFIF.</span></h1>
+<p class="intro">Creative designer and media enthusiast focused on turning ideas into meaningful visual experiences. Exploring the intersection of graphic design, digital communication, and creative production.</p>
+<div class="hero-actions"><a class="btn primary" href="#works">EXPLORE SELECTED WORKS ↗</a><a class="btn" href="mailto:aldosalim368@gmail.com">GET IN TOUCH ↗</a></div>
+</div>
+<div class="portrait-wrap"><img class="portrait" src="assets/portrait.jpg" alt="Portrait of Aldo Salim Afif"><div class="portrait-label">DESIGN · MEDIA · CREATIVE</div></div>
+</section>
+</div>
+<div class="marquee"><span>VISUAL COMMUNICATION</span> ✳ <span>GRAPHIC DESIGN</span> ✳ <span>CREATIVE PRODUCTION</span> ✳ <span>DIGITAL MEDIA</span> ✳ <span>VISUAL COMMUNICATION</span></div>
+<section id="about" class="wrap">
+<div class="section-head"><div><div class="mono">01 / A LITTLE INTRODUCTION</div><h2>ABOUT<br>THE CREATOR.</h2></div><p>A curious creative with a focus on visual storytelling, thoughtful design, and collaborative projects.</p></div>
+<div class="about-grid"><div class="about-copy">I’m Aldo Salim Afif — a creative practitioner who enjoys shaping ideas into <em>clear, engaging, and purposeful visual communication.</em></div>
+<div class="about-details">
+<div class="detail"><div class="mono">FOCUS</div><strong>Design & Media</strong><p>Graphic design, visual identity, social media content, and creative production.</p></div>
+<div class="detail"><div class="mono">TOOLS</div><strong>Creative Software</strong><p>Photoshop, Figma, Canva, CapCut, PixelLab, and Lightroom.</p></div>
+<div class="detail"><div class="mono">APPROACH</div><strong>Concept to Execution</strong><p>Translating briefs into visual systems and consistent creative assets.</p></div>
+<div class="detail"><div class="mono">BASED IN</div><strong>Jakarta, Indonesia</strong><p>Open to creative collaborations and new opportunities.</p></div>
+</div></div>
+</section>
+<section id="works" class="wrap">
+<div class="section-head"><div><div class="mono">02 / SELECTED PROJECTS</div><h2>MADE WITH<br>INTENTION.</h2></div><p>A selection of design, communication, and creative production projects from organizations, internships, and collaborations.</p></div>
+<div class="filters">
+<button class="filter active" data-filter="all">ALL WORKS</button><button class="filter" data-filter="identity">DESIGN & IDENTITY</button><button class="filter" data-filter="media">MEDIA & CONTENT</button><button class="filter" data-filter="campaign">CAMPAIGN</button>
+</div>
+<div class="projects">
+<article class="project" data-category="design" data-title="IAEI Indonesia" data-year="JUNE — OCTOBER 2026" data-image="assets/iaei-main.jpg"><div class="project-image"><img src="assets/iaei-main.jpg" alt="IAEI Indonesia design projects"></div><div class="project-meta"><div><h3>IAEI Indonesia</h3><p>Visual design · Event communication · Editorial</p></div><span class="year">2026</span></div></article>
+<article class="project" data-category="campaign" data-title="Forum Zakat Indonesia" data-year="SEPTEMBER — NOVEMBER 2026" data-image="assets/forum-zakat.jpg"><div class="project-image"><img src="assets/forum-zakat.jpg" alt="Forum Zakat Indonesia campaign design"></div><div class="project-meta"><div><h3>Forum Zakat Indonesia</h3><p>Volunteer graphic design · Campaign assets</p></div><span class="year">2026</span></div></article>
+<article class="project" data-category="media" data-title="EZStartInvest" data-year="2025 — PRESENT" data-image="assets/ezstartinvest.jpg"><div class="project-image"><img src="assets/ezstartinvest.jpg" alt="EZStartInvest design and content"></div><div class="project-meta"><div><h3>EZStartInvest</h3><p>Graphic design · Financial content</p></div><span class="year">2025—</span></div></article>
+<article class="project" data-category="design" data-title="Sharia Capital Market Week 2025" data-year="JANUARY — SEPTEMBER 2025" data-image="assets/scmw.jpg"><div class="project-image"><img src="assets/scmw.jpg" alt="Sharia Capital Market Week design"></div><div class="project-meta"><div><h3>Sharia Capital Market Week</h3><p>Coordinator · Design & documentation</p></div><span class="year">2025</span></div></article>
+<article class="project" data-category="design" data-title="WESHARE 2025" data-year="JUNE 2025" data-image="assets/weshare.jpg"><div class="project-image"><img src="assets/weshare.jpg" alt="WESHARE 2025 key visual"></div><div class="project-meta"><div><h3>WESHARE 2025</h3><p>Key visual · Event publication</p></div><span class="year">2025</span></div></article>
+<article class="project" data-category="media" data-title="PLP FEB UIN Jakarta" data-year="JANUARY — JUNE 2026" data-image="assets/plp-feb.jpg"><div class="project-image"><img src="assets/plp-feb.jpg" alt="PLP FEB UIN Jakarta content"></div><div class="project-meta"><div><h3>PLP FEB UIN Jakarta</h3><p>Graphic design · Digital publication</p></div><span class="year">2026</span></div></article>
+<article class="project" data-category="design" data-title="CHECXPERT Chess Tournament" data-year="JULY — AUGUST 2025" data-image="assets/chess.jpg"><div class="project-image"><img src="assets/chess.jpg" alt="CHECXPERT chess tournament design"></div><div class="project-meta"><div><h3>CHECXPERT Chess Tournament</h3><p>Visual identity · Event design system</p></div><span class="year">2025</span></div></article>
+<article class="project" data-category="design" data-title="Team HEAD Indonesia" data-year="APRIL 2026" data-image="assets/head-indonesia.jpg"><div class="project-image"><img src="assets/head-indonesia.jpg" alt="Team HEAD Indonesia campaign design"></div><div class="project-meta"><div><h3>Team HEAD Indonesia</h3><p>Graphic design · Sports campaign</p></div><span class="year">2026</span></div></article>
+<article class="project" data-category="campaign" data-title="P2EKS UIN Jakarta" data-year="NOVEMBER 2024" data-image="assets/p2eks.jpg"><div class="project-image"><img src="assets/p2eks.jpg" alt="P2EKS seminar creative work"></div><div class="project-meta"><div><h3>P2EKS UIN Jakarta</h3><p>Media curator · Key visual & publication</p></div><span class="year">2024</span></div></article>
+<article class="project" data-category="media" data-title="Poster & Editorial Collection" data-year="SELECTED WORKS" data-image="assets/poster-collection.jpg"><div class="project-image"><img src="assets/poster-collection.jpg" alt="Poster and editorial collection"></div><div class="project-meta"><div><h3>Poster & Editorial Collection</h3><p>Poster design · Infographics · Editorial</p></div><span class="year">SELECTED</span></div></article>
+</div>
+</section>
+<section id="experience" class="wrap">
+<div class="section-head"><div><div class="mono">03 / WHERE I’VE CONTRIBUTED</div><h2>EXPERIENCE<br>IN PRACTICE.</h2></div></div>
+<div class="experience"><p class="exp-intro">Working across campus organizations, creative teams, internships, and independent collaborations has shaped how I approach design and communication.</p>
+<div class="exp-list">
+<div class="exp"><div class="date">2026</div><div><h3>Internship — IAEI Indonesia</h3><p>Visual assets, publication materials, editorial content, and event communication.</p></div><div class="type">INTERNSHIP</div></div>
+<div class="exp"><div class="date">2026</div><div><h3>Support Graphic Designer — Forum Zakat Indonesia</h3><p>Volunteer design support for campaigns and organizational programs.</p></div><div class="type">VOLUNTEER</div></div>
+<div class="exp"><div class="date">2025—NOW</div><div><h3>Graphic Designer — EZStartInvest</h3><p>Visual content and communication for investment-related topics.</p></div><div class="type">CREATIVE</div></div>
+<div class="exp"><div class="date">2025</div><div><h3>Coordinator — Sharia Capital Market Week</h3><p>Coordinating design and documentation for a series of events.</p></div><div class="type">LEADERSHIP</div></div>
+<div class="exp"><div class="date">2024—2025</div><div><h3>Staff Creative & Design — Galeri Investasi Syariah</h3><p>Publication design and visual communication for campus activities.</p></div><div class="type">ORGANIZATION</div></div>
+<div class="exp"><div class="date">2024—2025</div><div><h3>Creative Collaborations</h3><p>P2EKS, WESHARE, CHECXPERT, and other design projects.</p></div><div class="type">PROJECTS</div></div>
+</div></div>
+</section>
+<section id="awards" class="wrap">
+<div class="section-head"><div><div class="mono">04 / RECOGNITION</div><h2>AWARDS &<br>ACHIEVEMENTS.</h2></div><p>Selected recognitions from poster design, infographic, and creative competitions.</p></div>
+<div class="awards">
+<div class="award"><div class="rank">GOLD</div><h3>4th SeIBa International Festival</h3><p>Gold Medal — Poster Design Competition · 2026</p></div>
+<div class="award"><div class="rank">01</div><h3>Iqtishad Fair — UIN Imam Bonjol</h3><p>1st Place — National Poster Design · 2024</p></div>
+<div class="award"><div class="rank">01</div><h3>UIN Halal Fair</h3><p>1st Place — National Infographic Competition · 2024</p></div>
+<div class="award"><div class="rank">02</div><h3>GenBI Fest</h3><p>2nd Place — National Poster Design · 2024</p></div>
+<div class="award"><div class="rank">03</div><h3>TEMILREG Jakarta</h3><p>3rd Place — Regional Poster Design · 2025</p></div>
+<div class="award"><div class="rank">HM</div><h3>Sharia Economic Week — UMY</h3><p>Honorable Mention — Poster Design · 2024</p></div>
+</div>
+</section>
+
+<section id="cv" class="wrap">
+<div class="section-head"><div><div class="mono">05 / THE FULL PROFILE</div><h2>CURRICULUM<br>VITAE.</h2></div><p>A concise overview of my education, experience, selected achievements, and creative capabilities. Download the full CV for more details.</p></div>
+<div class="cv-panel">
+  <div class="cv-copy">
+    <div class="mono">ALDO SALIM AFIF · CV 2026</div>
+    <h3>Beyond the selected works.</h3>
+    <p>Explore my academic background, organizational experience, creative projects, and skills in one document.</p>
+    <a class="btn primary" href="assets/cv-aldo-salim-afif.pdf" target="_blank" rel="noreferrer">VIEW / DOWNLOAD CV ↗</a>
+  </div>
+  <div class="cv-facts">
+    <div><span class="mono">EDUCATION</span><strong>UIN Syarif Hidayatullah Jakarta</strong><small>Islamic Economics · 2023—Present</small></div>
+    <div><span class="mono">CORE SKILLS</span><strong>Design · Photography · Videography</strong><small>Content management · Publication · Visual creativity</small></div>
+    <div><span class="mono">SELECTED EXPERIENCE</span><strong>IAEI · Forum Zakat · EZStartInvest</strong><small>GIS FEB · P2EKS · KSEI LiSEnSi</small></div>
+  </div>
+</div>
+</section>
+
+<section class="contact" id="contact"><div class="wrap">
+<div class="mono">06 / LET’S MAKE SOMETHING MEANINGFUL</div><h2>HAVE A PROJECT<br>IN MIND?</h2>
+<div class="contact-row"><p>Open to collaborations, creative opportunities, and conversations about design, media, and visual storytelling.</p><div class="contact-links"><a href="mailto:aldosalim368@gmail.com">EMAIL ↗</a><a href="https://www.instagram.com/aldolif_/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://www.linkedin.com/in/aldo-salim-afif/" target="_blank" rel="noreferrer">LINKEDIN ↗</a></div></div>
+</div></section>
+</main>
+<footer class="wrap"><span>© 2026 ALDO SALIM AFIF</span><span>DESIGNED WITH INTENTION · JAKARTA, INDONESIA</span><a href="#home">BACK TO TOP ↑</a></footer>
+<div class="modal" id="modal"><div class="modal-inner"><button class="modal-close" id="close">CLOSE ✕</button><img id="modal-img" src="" alt=""><div class="modal-caption"><strong id="modal-title"></strong><span id="modal-year"></span></div></div></div>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>nav.classList.toggle('show'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('show')));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+ document.querySelectorAll('.project').forEach(card=>{const f=btn.dataset.filter;card.style.display=(f==='all'||card.dataset.category===f||(f==='identity'&&card.dataset.category==='design'))?'block':'none';});
+}));
+const modal=document.getElementById('modal');
+document.querySelectorAll('.project').forEach(card=>card.addEventListener('click',()=>{
+ document.getElementById('modal-img').src=card.dataset.image;
+ document.getElementById('modal-title').textContent=card.dataset.title;
+ document.getElementById('modal-year').textContent=card.dataset.year;
+ modal.classList.add('open');document.body.style.overflow='hidden';
+}));
+function closeModal(){modal.classList.remove('open');document.body.style.overflow=''}
+document.getElementById('close').addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script>
+</body>
+</html>
